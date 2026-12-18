@@ -1,0 +1,13 @@
+# Sitio generado por Hugo (se vuelve a crear con "hugo")
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Archivos temporales de editores
+*~
+*.swp
+.DS_Store
+
+# Dropbox
+.dropbox
+.dropbox.attr

@@ -1,0 +1,108 @@
+/* Tipografía del sitio (se carga después del CSS del tema) */
+:root {
+    --font-body: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    --font-heading: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Títulos, menú, encabezados de tablas y pie de página en sans-serif */
+h1, h2, h3, h4, h5, h6,
+.post-title,
+.nav,
+.logo,
+#menu,
+.md-content th,
+.footer {
+    font-family: var(--font-heading);
+}
+
+.post-title {
+    font-size: 34px;
+}
+
+.md-content h2 {
+    font-size: 26px;
+}
+
+.md-content h3 {
+    font-size: 21px;
+}
+
+.md-content h4 {
+    font-size: 18px;
+}
+
+/* Tablas (docencia, charlas, proyectos) algo más compactas */
+.md-content table {
+    font-size: 15.5px;
+    line-height: 1.45;
+}
+
+/* La página de inicio (tipo "list" en PaperMod) usa fondo gris por defecto;
+   se usa el mismo fondo que el resto de las páginas. */
+.list {
+    background: var(--theme);
+}
+
+/* ---- Portada académica (layouts/home.html) ---- */
+.academic-header {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin: 32px 0 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.academic-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.academic-name {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.academic-subtitle {
+    color: var(--secondary);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.academic-header .social-icons {
+    padding: 0;
+}
+
+.academic-header .social-icons a {
+    padding: 0 10px 0 0;
+}
+
+.academic-header .social-icons a svg {
+    height: 24px;
+    width: 24px;
+}
+
+.academic-content h3:first-child {
+    margin-top: 0;
+}
+
+@media (max-width: 600px) {
+    .academic-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .academic-header .social-icons {
+        justify-content: center;
+    }
+}

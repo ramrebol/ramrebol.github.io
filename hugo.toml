@@ -1,0 +1,110 @@
+baseURL = ''
+languageCode = 'en-us'
+title = 'RamRebol Website'
+theme = 'hugo-PaperMod'
+
+
+
+[languages]
+  [languages.en]
+    contentDir = 'content'
+    label = 'English'
+    weight = 10
+    [[languages.en.menus.main]]
+      name = 'Home'
+      pageRef = '/'
+      weight = 10
+    # Docencia en borrador (draft = true): menú desactivado. Para reactivar, quitar los '#'.
+    # [[languages.en.menus.main]]
+    #   name = 'Teaching'
+    #   pageRef = '/teaching'
+    #   weight = 20
+    # Tesistas en borrador (draft = true): menú desactivado. Para reactivar, quitar los '#'.
+    # [[languages.en.menus.main]]
+    #   name = 'Students'
+    #   pageRef = '/students'
+    #   weight = 30
+    [[languages.en.menus.main]]
+      name = 'Research'
+      pageRef = '/research'
+      weight = 40
+    [[languages.en.menus.main]]
+      name = 'Talks'
+      pageRef = '/talks'
+      weight = 50
+    [[languages.en.menus.main]]
+      name = 'Useful links'
+      pageRef = '/useful_links'
+      weight = 60
+  [languages.es]
+    contentDir = 'content'
+    label = 'Español'
+    weight = 20
+    [[languages.es.menus.main]]
+      name = 'Inicio'
+      pageRef = '/'
+      weight = 10
+    # Docencia en borrador (draft = true): menú desactivado. Para reactivar, quitar los '#'.
+    # [[languages.es.menus.main]]
+    #   name = 'Docencia'
+    #   pageRef = '/teaching'
+    #   weight = 20
+    # Tesistas en borrador (draft = true): menú desactivado. Para reactivar, quitar los '#'.
+    # [[languages.es.menus.main]]
+    #   name = 'Tesistas'
+    #   pageRef = '/students'
+    #   weight = 30
+    [[languages.es.menus.main]]
+      name = 'Investigación'
+      pageRef = '/research'
+      weight = 40
+    [[languages.es.menus.main]]
+      name = 'Presentaciones'
+      pageRef = '/talks'
+      weight = 50
+    [[languages.es.menus.main]]
+      name = 'Enlaces útiles'
+      pageRef = '/useful_links'
+      weight = 60
+
+
+[frontmatter]
+  lastmod = ['lastmod', ':fileModTime', ':default']
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)']]
+[params]
+  math = true
+
+  # Portada (layouts/home.html). Para agregar foto: guárdala en static/images/
+  # y descomenta la línea "image".
+  [params.academicProfile]
+    name = 'Ramiro J. Rebolledo Cormack'
+    # image = '/images/foto.jpg'
+
+  [[params.socialIcons]]
+    name = 'orcid'
+    title = 'ORCID'
+    url = 'https://orcid.org/0000-0002-3136-9025'
+  [[params.socialIcons]]
+    name = 'googlescholar'
+    title = 'Google Scholar'
+    url = 'https://scholar.google.cl/citations?user=s7hQKgUAAAAJ'
+  [[params.socialIcons]]
+    name = 'researchgate'
+    title = 'ResearchGate'
+    url = 'https://www.researchgate.net/profile/Ramiro-Rebolledo'
+  [[params.socialIcons]]
+    name = 'github'
+    title = 'GitHub'
+    url = 'https://github.com/ramrebol'
+  [[params.socialIcons]]
+    name = 'linkedin'
+    title = 'LinkedIn'
+    url = 'https://www.linkedin.com/in/ramrebol/'

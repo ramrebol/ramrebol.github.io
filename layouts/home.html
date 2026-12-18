@@ -1,0 +1,20 @@
+{{- /* Portada académica: encabezado (foto opcional, nombre, cargo, íconos) + contenido de _index.<lang>.md */ -}}
+{{- define "main" }}
+{{- with site.Params.academicProfile }}
+<header class="academic-header">
+  {{- with .image }}
+  <img class="academic-photo" src="{{ . | absURL }}" alt="{{ site.Params.academicProfile.name }}" width="160" height="160">
+  {{- end }}
+  <div class="academic-id">
+    <h1 class="academic-name">{{ .name }}</h1>
+    {{- with $.Params.subtitle }}
+    <p class="academic-subtitle">{{ . | markdownify }}</p>
+    {{- end }}
+    {{- partial "social_icons.html" (dict "align" "left") }}
+  </div>
+</header>
+{{- end }}
+<div class="post-content md-content academic-content">
+  {{ .Content }}
+</div>
+{{- end }}
