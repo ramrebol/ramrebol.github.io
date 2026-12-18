@@ -86,7 +86,7 @@ theme = 'hugo-PaperMod'
   # y descomenta la línea "image".
   [params.academicProfile]
     name = 'Ramiro J. Rebolledo Cormack'
-    # image = '/images/foto.jpg'
+    image = '/images/perfil.jpg'
 
   [[params.socialIcons]]
     name = 'orcid'
