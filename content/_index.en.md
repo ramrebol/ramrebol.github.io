@@ -2,7 +2,7 @@
 date = '2026-06-20T12:33:41-04:00'
 draft = false
 title = 'Home'
-subtitle = 'Assistant Professor · Universidad de Concepción, Chillán campus'
+subtitle = 'Associate Professor · Universidad de Concepción'
 [params]
   math = true
 +++
